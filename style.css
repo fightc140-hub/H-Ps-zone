@@ -1,0 +1,236 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #030308;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image:
+        radial-gradient(ellipse at 15% 40%, #500000 0%, transparent 40%),
+        radial-gradient(ellipse at 85% 40%, #001d68 0%, transparent 40%);
+}
+
+.top-header {
+    min-height: 85px;
+    padding: 15px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-bottom: 3px solid #e00020;
+    background: #08080d;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand h1 {
+    font-size: 35px;
+    font-weight: 1000;
+    font-style: italic;
+    color: #fff;
+    text-shadow: 3px 3px #e00020;
+}
+
+.crown {
+    color: gold;
+    font-size: 42px;
+}
+
+.header-text {
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.header-text span {
+    color: #ff1744;
+}
+
+.console-label {
+    border: 2px solid #087bff;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    box-shadow: 0 0 15px #006aff;
+}
+
+.hero {
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px 15px;
+    background:
+        radial-gradient(ellipse at center, #171725 0%, #050509 70%);
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1000px;
+}
+
+.welcome {
+    color: #00aaff;
+    font-size: 20px;
+    letter-spacing: 7px;
+    font-weight: bold;
+}
+
+.main-title {
+    margin-top: 12px;
+    font-size: clamp(65px, 12vw, 125px);
+    font-weight: 1000;
+    font-style: italic;
+    color: white;
+    text-shadow:
+        5px 5px #c90020,
+        0 0 25px #087bff;
+}
+
+.main-title span {
+    display: block;
+    margin-top: 5px;
+    font-size: clamp(17px, 3vw, 27px);
+    letter-spacing: 8px;
+    color: #ddd;
+    text-shadow: none;
+}
+
+.tagline {
+    margin: 20px 0;
+    font-size: 28px;
+    font-style: italic;
+    color: #eee;
+}
+
+.goldhen-button {
+    width: min(90%, 650px);
+    min-height: 115px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 25px auto;
+    border: 5px solid #ffbf00;
+    border-radius: 25px;
+    background: linear-gradient(145deg, #241600, #050505);
+    color: #ffd43b;
+    font-size: clamp(30px, 6vw, 65px);
+    font-weight: 1000;
+    font-style: italic;
+    cursor: pointer;
+    box-shadow:
+        0 0 15px #ffb000,
+        inset 0 0 20px #a75c00;
+}
+
+.goldhen-button:active {
+    transform: scale(.97);
+}
+
+.button-crown,
+.arrow {
+    color: #ffcf25;
+}
+
+.status {
+    min-height: 25px;
+    color: #00b7ff;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px 4%;
+}
+
+.feature {
+    min-height: 85px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border: 2px solid #087bff;
+    border-radius: 15px;
+    background: #080b17;
+    box-shadow: 0 0 12px #005eff;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.feature:nth-child(even) {
+    border-color: #ed1236;
+    box-shadow: 0 0 12px #ed1236;
+}
+
+.feature span {
+    font-size: 27px;
+}
+
+footer {
+    min-height: 65px;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    border-top: 3px solid #087bff;
+    background: #08080d;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+footer span {
+    color: gold;
+    font-size: 30px;
+}
+
+@media (max-width: 650px) {
+    .top-header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-text {
+        font-size: 13px;
+        letter-spacing: 3px;
+    }
+
+    .console-label {
+        font-size: 12px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .feature {
+        flex-direction: column;
+        gap: 5px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .goldhen-button {
+        min-height: 85px;
+        gap: 12px;
+    }
+}
